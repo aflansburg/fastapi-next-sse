@@ -4,6 +4,9 @@ The Next.js `/api/process-stream` route proxies the FastAPI `/runs-stream` route
 
 Together they expose a simulation of a long running task, with graphical updates to the Next.js frontend.
 
+![SSE Demo](sse.gif)
+
+
 # Setup
 
 ## Python FastAPI Backend
